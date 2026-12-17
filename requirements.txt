@@ -21,7 +21,7 @@ asyncpg
 celery[redis]
 flower
 # Django backend (ADR 007). Coexists with FastAPI until phase 13.
-django>=6.1.1
+django>=6.1.4
 django-ninja>=1.8.0
 djoser>=2.3.5
 djangorestframework>=3.18.3
